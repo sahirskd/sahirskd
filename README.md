@@ -3,7 +3,7 @@
 
 <!-- Typing animation banner -->
 <a href="https://sahir.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=ML+Engineer+%26+Senior+Software+Engineer;5%2B+years+building+enterprise+%26+AI/ML+systems;AEM+%7C+MERN+%7C+MLOps+%7C+LLMs+%7C+Agentic+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=700&lines=AI/ML+Engineer+%26+Senior+Software+Engineer;5%2B+years+building+enterprise+%26+AI/ML+systems;AEM+%7C+MERN+%7C+MLOps+%7C+LLMs+%7C+Agentic+AI" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,9 +23,9 @@
 
 ## 🧠 About Me
 
-I'm an **ML Engineer & Senior Software Engineer** with 5+ years of experience building enterprise-grade systems and shipping production AI — not just notebooks. Currently at **Concentrix Catalyst**, where I architect agentic AI pipelines and lead high-profile search integrations for clients like **T-Mobile** and **Microchip Technology**.
+*GenAI and Machine Learning Engineer* with *5+ years* building and deploying production ML for enterprise clients. Specialized in hybrid search and RAG systems, computer vision, and explainable tabular models, with a focus on latency-constrained deployment on AWS.
 
-- 🤖 I build **end-to-end ML systems** — from model development and MLOps pipelines to LLM orchestration and explainable AI
+- 🤖 I build **end-to-end AI/ML systems** — from model development and MLOps pipelines to LLM orchestration and explainable AI
 - 🏗️ Deep roots in **enterprise engineering**: AEM, MERN stack, Electron/Tauri desktop apps
 - 🎯 Recognitions: **Employee of the Year** @ Techchefz · **Top Performer** @ Concentrix · **Coveo MVP 2026**
 - 🎓 **Advanced AI/ML Specialization** @ Scaler + MCA
